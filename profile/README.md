@@ -1,21 +1,29 @@
 <div align="center">
-  <img src="https://avatars.githubusercontent.com/u/369260601?s=200&amp;v=4" width="96" alt="Heliotherm Edelweiss">
-  <h1>Heliotherm</h1>
-  <p>Heat pumps designed and manufactured in Tyrol, Austria.</p>
-  <a href="https://www.heliotherm.com/"><img alt="Heliotherm website" src="https://img.shields.io/badge/HELIOTHERM.COM-C00A26?style=for-the-badge"></a>
-  <a href="https://at.linkedin.com/company/heliotherm"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-292D32?style=for-the-badge"></a>
-  <a href="https://www.instagram.com/heliotherm.diewaermepumpe/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-292D32?style=for-the-badge"></a>
-  <a href="https://www.facebook.com/heliotherm.waermepumpen"><img alt="Facebook" src="https://img.shields.io/badge/Facebook-292D32?style=for-the-badge"></a>
+  <a href="https://www.heliotherm.com/"><img alt="Heliotherm — Heat pumps from Tyrol" width="100%" src="https://raw.githubusercontent.com/heliotherm-heatpumps/.github/main/profile/profile.png"></a>
+  <br><br>
+  <a href="https://www.heliotherm.com/"><img alt="Heliotherm" src="https://raw.githubusercontent.com/heliotherm-heatpumps/.github/main/profile/Heliotherm.svg"></a>
+  <a href="https://at.linkedin.com/company/heliotherm"><img alt="LinkedIn" src="https://raw.githubusercontent.com/heliotherm-heatpumps/.github/main/profile/LinkedIn.svg"></a>
+  <a href="https://www.instagram.com/heliotherm.diewaermepumpe/"><img alt="Instagram" src="https://raw.githubusercontent.com/heliotherm-heatpumps/.github/main/profile/Instagram.svg"></a>
+  <a href="https://www.facebook.com/heliotherm.waermepumpen"><img alt="Facebook" src="https://raw.githubusercontent.com/heliotherm-heatpumps/.github/main/profile/Facebook.svg"></a>
+  <a href="https://www.youtube.com/user/HeliothermAustria"><img alt="YouTube" src="https://raw.githubusercontent.com/heliotherm-heatpumps/.github/main/profile/YouTube.svg"></a>
 </div>
 
 ## Home Assistant
 
-We're working on a way to connect Heliotherm heat pumps to Home Assistant over your local network. Our goal is to let you monitor your heating system without a cloud connection.
+We design and manufacture heat pumps in Langkampfen, Austria. Our goal is to let you monitor your Heliotherm heat pump over your local network without a cloud connection.
 
-**Project status** · No installable version is available yet. We’ll list compatible controllers and firmware versions once we’ve tested them.
+**In development.** There is no installable release yet. We’ll list supported models and firmware versions after testing.
 
-[Explore the project](https://github.com/heliotherm-heatpumps/home-assistant-heliotherm) · [Check for releases](https://github.com/heliotherm-heatpumps/home-assistant-heliotherm/releases)
+[Explore the project](https://github.com/heliotherm-heatpumps/home-assistant-heliotherm) · [Roadmap](https://github.com/heliotherm-heatpumps/home-assistant-heliotherm/blob/main/ROADMAP.md) · [Discussions](https://github.com/heliotherm-heatpumps/home-assistant-heliotherm/discussions) · [Releases](https://github.com/heliotherm-heatpumps/home-assistant-heliotherm/releases)
 
-## Getting help
+## Home Assistant auf Deutsch
 
-For questions about your heating system, contact your installer or visit [Heliotherm](https://www.heliotherm.com/). For software suggestions, [open an issue](https://github.com/heliotherm-heatpumps/home-assistant-heliotherm/issues/new/choose). Please keep serial numbers, addresses and login details out of public posts.
+Wir entwickeln und fertigen Wärmepumpen in Langkampfen in Tirol. Mit unserer geplanten Integration möchten wir Messwerte direkt im lokalen Netzwerk verfügbar machen. Eine installierbare Version gibt es noch nicht.
+
+[Projekt auf Deutsch](https://github.com/heliotherm-heatpumps/home-assistant-heliotherm/blob/main/README.de.md) · [Funktion vorschlagen](https://github.com/heliotherm-heatpumps/home-assistant-heliotherm/issues/new?template=feature_request.yml) · [Fragen stellen](https://github.com/heliotherm-heatpumps/home-assistant-heliotherm/discussions)
+
+---
+
+For help with an installed heat pump, contact your installer. Please keep serial numbers, addresses and login details out of public posts.
+
+Bei Fragen zum Betrieb deiner Wärmepumpe hilft dir dein Installateur. Bitte veröffentliche keine Seriennummern, Adressen oder Zugangsdaten.
